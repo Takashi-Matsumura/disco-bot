@@ -9,9 +9,13 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "bufferutil": "^4.0.9",
+    "discord.js": "^14.24.2",
     "next": "16.0.3",
     "react": "19.2.0",
-    "react-dom": "19.2.0"
+    "react-dom": "19.2.0",
+    "utf-8-validate": "^6.0.5",
+    "zlib-sync": "^0.1.10"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
